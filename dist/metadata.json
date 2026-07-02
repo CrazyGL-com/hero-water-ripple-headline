@@ -1,0 +1,293 @@
+{
+  "name": "Water Ripple Headline",
+  "slug": "water-ripple-headline",
+  "version": 1,
+  "description": "A bold headline printed on a moonlit pool. Stacked Gerstner waves and pointer-driven Gaussian wakes bend the letters in real time, and the CTA fires a circular wavefront across the surface. Reflective night water with soft moon highlights and a low cinematic camera.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "water",
+    "ripple",
+    "headline",
+    "moonlight",
+    "reflection",
+    "interactive",
+    "webgl",
+    "premium",
+    "typography"
+  ],
+  "category": "Premium",
+  "featured": true,
+  "poster": "/images/heroes/water-ripple-headline.png",
+  "install": {
+    "package": "@crazygl/hero-water-ripple-headline"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1180,
+    "managedHeight": true,
+    "defaultHeight": 760,
+    "styleInheritance": "none",
+    "usesCanvas": true,
+    "usesWebGL": true,
+    "usesThree": false,
+    "pointerTracking": true,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": false,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer",
+      "none"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "text",
+            "default": "Still as moonlight."
+          },
+          {
+            "id": "subheading",
+            "label": "Subheading",
+            "type": "textarea",
+            "default": "Touch the surface. The letters bend."
+          },
+          {
+            "id": "ctaLabel",
+            "label": "CTA label",
+            "type": "text",
+            "default": "Make a wave",
+            "description": "Leave empty to hide the button."
+          },
+          {
+            "id": "onCTAClick",
+            "label": "On CTA click",
+            "type": "text",
+            "default": "",
+            "description": "URL to navigate to when clicked. From code you can also pass a function \u2014 same prop name, type-detected at runtime."
+          }
+        ]
+      },
+      {
+        "label": "Water",
+        "fields": [
+          {
+            "id": "waveAmplitude",
+            "label": "Wave amplitude",
+            "type": "slider",
+            "default": 0.04,
+            "min": 0,
+            "max": 0.1,
+            "step": 0.001
+          },
+          {
+            "id": "waveSpeed",
+            "label": "Wave speed",
+            "type": "slider",
+            "default": 1,
+            "min": 0,
+            "max": 3,
+            "step": 0.01
+          },
+          {
+            "id": "surfaceDetail",
+            "label": "Surface detail",
+            "type": "slider",
+            "default": 1,
+            "min": 0,
+            "max": 2,
+            "step": 0.01
+          },
+          {
+            "id": "surfaceColor",
+            "label": "Surface",
+            "type": "color",
+            "default": "#0c1626"
+          },
+          {
+            "id": "waterTint",
+            "label": "Water tint",
+            "type": "color",
+            "default": "#1a3a66"
+          },
+          {
+            "id": "specularIntensity",
+            "label": "Specular intensity",
+            "type": "slider",
+            "default": 1.5,
+            "min": 0,
+            "max": 3,
+            "step": 0.01
+          },
+          {
+            "id": "moonlightColor",
+            "label": "Moonlight",
+            "type": "color",
+            "default": "#cfddff"
+          }
+        ]
+      },
+      {
+        "label": "Text on water",
+        "fields": [
+          {
+            "id": "textColor",
+            "label": "Text color",
+            "type": "color",
+            "default": "#e6ecf3"
+          },
+          {
+            "id": "textOpacity",
+            "label": "Text opacity",
+            "type": "slider",
+            "default": 0.9,
+            "min": 0,
+            "max": 1,
+            "step": 0.01
+          },
+          {
+            "id": "textScale",
+            "label": "Text scale",
+            "type": "slider",
+            "default": 1,
+            "min": 0.5,
+            "max": 1.5,
+            "step": 0.01
+          }
+        ]
+      },
+      {
+        "label": "Pointer",
+        "fields": [
+          {
+            "id": "rippleStrength",
+            "label": "Ripple strength",
+            "type": "slider",
+            "default": 0.7,
+            "min": 0,
+            "max": 1,
+            "step": 0.01
+          },
+          {
+            "id": "rippleDecay",
+            "label": "Ripple decay",
+            "type": "slider",
+            "default": 1,
+            "min": 0,
+            "max": 2,
+            "step": 0.01
+          }
+        ]
+      },
+      {
+        "label": "Background",
+        "fields": [
+          {
+            "id": "skyTop",
+            "label": "Sky top",
+            "type": "color",
+            "default": "#06090f"
+          },
+          {
+            "id": "skyBottom",
+            "label": "Sky bottom",
+            "type": "color",
+            "default": "#1a2a40"
+          },
+          {
+            "id": "horizonY",
+            "label": "Horizon Y",
+            "type": "slider",
+            "default": 0.55,
+            "min": 0,
+            "max": 1,
+            "step": 0.01
+          },
+          {
+            "id": "starDensity",
+            "label": "Star density",
+            "type": "slider",
+            "default": 0.04,
+            "min": 0,
+            "max": 1,
+            "step": 0.02
+          },
+          {
+            "id": "starBrightness",
+            "label": "Star brightness",
+            "type": "slider",
+            "default": 1,
+            "min": 0,
+            "max": 3,
+            "step": 0.05
+          }
+        ]
+      },
+      {
+        "label": "Camera",
+        "fields": [
+          {
+            "id": "cameraTilt",
+            "label": "Camera tilt",
+            "type": "slider",
+            "default": 16.5,
+            "min": 0,
+            "max": 60,
+            "step": 0.5,
+            "unit": "\u00b0"
+          },
+          {
+            "id": "surfaceY",
+            "label": "Surface Y",
+            "type": "slider",
+            "default": -0.25,
+            "min": -2,
+            "max": 2,
+            "step": 0.05,
+            "unit": "world"
+          },
+          {
+            "id": "surfaceZ",
+            "label": "Surface Z",
+            "type": "slider",
+            "default": 0,
+            "min": -3,
+            "max": 3,
+            "step": 0.05,
+            "unit": "world"
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "headingFontFamily",
+            "label": "Heading font",
+            "type": "font",
+            "default": "Playfair Display"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Heading weight",
+            "type": "slider",
+            "default": 800,
+            "min": 400,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      }
+    ]
+  }
+}
